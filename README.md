@@ -9,6 +9,8 @@
 
 結果はSQLiteに保存され、一覧で確認できます。
 
+![動作画面](screenshot.png)
+
 ## 動かし方
 
 ```bash
