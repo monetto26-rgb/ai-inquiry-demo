@@ -1,0 +1,19 @@
+{
+    "name": "demo/ai-inquiry-classifier",
+    "description": "問い合わせをAIで分類し、返信の下書きを作るデモ",
+    "type": "project",
+    "require": {
+        "php": ">=8.2",
+        "ext-pdo_sqlite": "*",
+        "anthropic-ai/sdk": "^1.0",
+        "guzzlehttp/guzzle": "^7"
+    },
+    "autoload": {
+        "psr-4": { "Demo\\": "src/" }
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}
